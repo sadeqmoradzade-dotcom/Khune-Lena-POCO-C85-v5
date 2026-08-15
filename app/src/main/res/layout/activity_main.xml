@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F5F7FB">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="خونه لنا" android:textSize="32sp" android:textStyle="bold" android:gravity="center" android:textColor="#18202A" android:paddingTop="8dp"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="کنترل هوشمند خانه با پیامک" android:textSize="15sp" android:gravity="center" android:textColor="#667085" android:paddingBottom="18dp"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:background="#FFFFFF">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="تنظیمات اتصال" android:textSize="19sp" android:textStyle="bold" android:textColor="#18202A"/>
+<EditText android:id="@+id/phoneNumber" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="شماره دستگاه را وارد کنید" android:inputType="phone" android:singleLine="true" android:padding="12dp"/>
+<Spinner android:id="@+id/simSpinner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"/>
+</LinearLayout>
+<Button android:id="@+id/travelButton" android:layout_width="match_parent" android:layout_height="60dp" android:text="✈  حالت سفر" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="14dp"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="دزدگیر" android:textSize="20sp" android:textStyle="bold" android:textColor="#18202A" android:layout_marginTop="18dp"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<Button android:id="@+id/alarmOn" android:layout_width="0dp" android:layout_height="55dp" android:layout_weight="1" android:text="🔒 فعال کردن"/>
+<Button android:id="@+id/alarmOff" android:layout_width="0dp" android:layout_height="55dp" android:layout_weight="1" android:text="🔓 غیرفعال کردن"/>
+</LinearLayout>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="روشنایی‌ها" android:textSize="20sp" android:textStyle="bold" android:textColor="#18202A" android:layout_marginTop="18dp"/>
+<LinearLayout android:id="@+id/lightsContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+<Button android:id="@+id/testButton" android:layout_width="match_parent" android:layout_height="52dp" android:text="ارسال تست SMS" android:layout_marginTop="12dp"/>
+<TextView android:id="@+id/statusText" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="● آماده" android:textSize="15sp" android:textColor="#667085" android:gravity="center" android:paddingTop="16dp" android:paddingBottom="12dp"/>
+</LinearLayout></ScrollView>
